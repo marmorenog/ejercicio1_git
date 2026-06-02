@@ -7,13 +7,21 @@ menu="""1. Consultar saldo
 
 while True:
     print(menu)
-    opc=input("Ingrese opción: ")
+    opc=input("Selecciona una opción: ")
     if opc=="1":
-        pass
+        print("CONSULTAR SALDO")
     elif opc=="2":
-        pass
+        print("DEPOSITAR SALDO")
+        try:
+            monto=int(input("Monto a depositar: "))
+            if monto>=1:
+                break
+            else:
+                print("El monto debe ser mayor a 0")
+        except:
+            print("Error! Debe ingresar número!!")
     elif opc=="3":
-        pass
+        print("GIRAR DINERO")
     elif opc=="4":
         print("Gracias, por utilizar el cajero!!")
         break
