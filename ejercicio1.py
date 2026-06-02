@@ -13,4 +13,6 @@ except:
 porcentaje_descuento=(precio*Descuento)/100
 precio_final = precio -porcentaje_descuento
 
-print(precio_final)
+print("Precio:",precio)
+print("Descuento:",Descuento)
+print("Precio Final:",precio_final)
